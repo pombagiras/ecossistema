@@ -1,4 +1,4 @@
-# 🌹 POMBAGIRAS & TRANSGENDER • ECOSSISTEMA SAGRADO
+# 🌹 POMBAGIRAS & O SAGRADO • ECOSSISTEMA
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=900&size=32&duration=3000&pause=1000&color=F7C35C&center=true&vCenter=true&width=600&lines=ENCRUZILHADA+DIGITAL;AXÉ+PARA+TODOS+OS+CORPOS;POMBAGIRA+É+RESISTÊNCIA;TRANS+EXISTEM+E+RESISTEM" alt="Typing SVG" />
