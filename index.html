@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌹 ECO SAGRADO · POMBAGIRAS TRANS · ALEXIA MELUSINE</title>
+    
+    <!-- FONTES E META -->
+    <meta name="theme-color" content="#8B0000">
+    <meta name="description" content="Portal de conexão entre a força das Pombagiras e a comunidade trans. 28+ links, encruzilhadas digitais e axé.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,900&family=Raleway:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FONT AWESOME 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0c0b0e;
+            background-image: radial-gradient(circle at 10% 20%, rgba(139, 0, 0, 0.15) 0%, transparent 30%),
+                              repeating-linear-gradient(45deg, rgba(255, 140, 0, 0.02) 0px, rgba(255, 140, 0, 0.02) 2px, transparent 2px, transparent 6px);
+            color: #f5e6d3;
+            font-family: 'Raleway', sans-serif;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.1"><path d="M20,30 Q40,15 60,30 T100,30" stroke="%23b8860b" fill="none" stroke-width="0.5"/><circle cx="70" cy="60" r="3" fill="%23cd5c5c"/><circle cx="30" cy="70" r="5" fill="%23b22222"/><path d="M10,80 Q30,90 50,80 T90,85" stroke="%23daa520" fill="none" stroke-width="0.4"/></svg>');
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .encruzilhada-sagrada {
+            position: relative;
+            z-index: 2;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1rem 0.8rem;
+            width: 100%;
+        }
+
+        .alto-axe {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            width: 100%;
+        }
+
+        .pomba-gira-coroa {
+            font-size: 3.5rem;
+            filter: drop-shadow(0 0 10px #b22222);
+            animation: chama 3s infinite alternate;
+        }
+
+        @keyframes chama {
+            0% { filter: drop-shadow(0 0 2px #ff8c00); transform: scale(1); }
+            100% { filter: drop-shadow(0 0 20px #ff1493); transform: scale(1.02); }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 10vw, 4.5rem);
+            font-weight: 900;
+            font-style: italic;
+            background: linear-gradient(135deg, #f08080, #ffb6c1, #d4af37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.1;
+            text-shadow: 2px 2px 10px rgba(220, 20, 60, 0.5);
+            padding: 0 0.2rem;
+            word-break: break-word;
+        }
+
+        .subtitulo-visceral {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            word-spacing: 4px;
+            color: #d4af37;
+            border-bottom: 2px dashed #b22222;
+            border-top: 2px dashed #b22222;
+            padding: 0.8rem 0.5rem;
+            margin: 1rem 0 0.5rem;
+            text-transform: uppercase;
+            width: 100%;
+        }
+
+        .trans-pomba {
+            background: rgba(139, 0, 0, 0.25);
+            backdrop-filter: blur(4px);
+            padding: 0.5rem 1.2rem;
+            border-radius: 100px;
+            display: inline-block;
+            font-weight: 700;
+            border: 1px solid #daa520;
+            color: #ffdead;
+            margin: 0.8rem 0;
+            font-size: 0.9rem;
+        }
+
+        .contador-redes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            background: rgba(0,0,0,0.5);
+            padding: 1rem 0.8rem;
+            border-radius: 40px;
+            border-left: 5px solid #b22222;
+            border-right: 5px solid #daa520;
+            margin: 1.5rem 0;
+            width: 100%;
+        }
+
+        .contador-item {
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .contador-item i {
+            color: #cd5c5c;
+        }
+
+        .badge-28 {
+            background: #b22222;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 1.6rem;
+            color: black;
+            background: linear-gradient(145deg, #daa520, #f0e68c);
+        }
+
+        .ecossistema-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 0.8rem;
+            margin: 2rem 0;
+            width: 100%;
+        }
+
+        @media (max-width: 480px) {
+            .ecossistema-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.6rem;
+            }
+        }
+
+        .link-card {
+            background: rgba(20, 12, 18, 0.8);
+            backdrop-filter: blur(3px);
+            border: 1px solid #8b4513;
+            border-radius: 25px 8px 25px 8px;
+            padding: 0.8rem 0.4rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.7);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            color: #f5e6d3;
+            border-bottom: 3px solid transparent;
+            border-image: repeating-linear-gradient(45deg, #b22222, #daa520, #b22222) 1;
+            min-height: 110px;
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            border-color: #daa520;
+            background: rgba(80, 20, 20, 0.8);
+            box-shadow: 0 0 25px #b22222;
+        }
+
+        .link-card i {
+            font-size: 1.8rem;
+            filter: drop-shadow(0 0 5px gold);
+        }
+
+        .link-nome {
+            font-weight: 700;
+            font-size: 0.8rem;
+            line-height: 1.2;
+            padding: 0 0.2rem;
+        }
+
+        .link-handle {
+            font-size: 0.65rem;
+            opacity: 0.8;
+            background: #2a1a1a;
+            width: 100%;
+            padding: 3px 0;
+            border-radius: 20px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+        }
+
+        .alto-conceito {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+            background: linear-gradient(145deg, #1f1212, #0c050b);
+            padding: 1.5rem;
+            border-radius: 30px 0 30px 0;
+            border: 1px solid #b22222;
+            box-shadow: inset 0 0 30px #2a0f0f;
+            width: 100%;
+        }
+
+        .texto-sagrado {
+            flex: 2 1 250px;
+        }
+
+        .texto-sagrado h2 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            color: #e9c46a;
+            border-left: 8px solid #b22222;
+            padding-left: 15px;
+            margin-bottom: 0.8rem;
+        }
+
+        .destaque-trans {
+            color: #ffa07a;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .selo-pombagira {
+            flex: 1 1 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4rem;
+            background: #2f1212;
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            box-shadow: 0 0 40px #b22222;
+            margin: 0 auto;
+        }
+
+        .trindade-github {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            background: #0f0609;
+            padding: 1.5rem 0.8rem;
+            border-radius: 60px 15px 60px 15px;
+            margin: 2rem 0;
+            border: 2px solid #8b4513;
+            width: 100%;
+        }
+
+        .git-org {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #1e1215;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            border: 1px solid #daa520;
+            transition: 0.2s;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .git-org a {
+            color: #f5e6d3;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .paginas-oficiais {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0 1.5rem;
+            width: 100%;
+        }
+
+        .oficial-card {
+            background: black;
+            border: 2px solid;
+            border-image: linear-gradient(45deg, gold, crimson) 1;
+            padding: 0.8rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 900;
+            text-transform: uppercase;
+            transition: 0.2s;
+            flex: 1 1 auto;
+            min-width: 140px;
+            text-align: center;
+        }
+
+        .oficial-card a {
+            color: #f5e6d3;
+            text-decoration: none;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .feature-spotify {
+            background: #1c0f13;
+            border-radius: 25px;
+            padding: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+            border: 2px solid #b8860b;
+            width: 100%;
+        }
+
+        .spotify-player-placeholder {
+            background: #282828;
+            border-radius: 40px;
+            flex: 3;
+            min-width: 200px;
+            display: flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .fake-player {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #1db954;
+            font-size: 0.9rem;
+        }
+
+        .btn-ouvir {
+            background: #1db954;
+            color: black;
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            font-weight: bold;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .axe-footer {
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 2px dashed #b22222;
+            padding-top: 1.5rem;
+            color: #b8a88b;
+            width: 100%;
+        }
+
+        .rosa-giratoria {
+            display: inline-block;
+            animation: girar 12s infinite linear;
+            font-size: 1rem;
+        }
+
+        @keyframes girar {
+            from { transform: rotate(0deg); } to { transform: rotate(360deg); }
+        }
+
+        .small-note {
+            font-size: 0.7rem;
+            color: #a38d6f;
+            margin-top: 0.5rem;
+        }
+
+        img, svg, iframe {
+            max-width: 100%;
+        }
+
+        /* ÍCONES DE FALLBACK - ESSES FUNCIONAM 100% */
+        .fa-comment, .fa-message {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="encruzilhada-sagrada">
+        <div class="alto-axe">
+            <div class="pomba-gira-coroa">🌹🔥👠</div>
+            <h1>POMBAGIRAS<br>& TRANSGENDER</h1>
+            <div class="subtitulo-visceral">encruzilhada digital · axé para todos os corpos</div>
+            <span class="trans-pomba"><i class="fas fa-venus-mars"></i> corpos sagrados, existências reais <i class="fas fa-skull"></i></span>
+        </div>
+
+        <div class="contador-redes">
+            <div class="contador-item"><i class="fas fa-link"></i> <span class="contador-numero">28</span> PORTAIS</div>
+            <div class="contador-item"><i class="fas fa-transgender-alt"></i> TRANScentrais</div>
+            <div class="badge-28">28</div>
+            <div class="contador-item"><i class="fas fa-fire"></i> POMBAGIRAS</div>
+        </div>
+
+        <div class="ecossistema-grid" id="redesGrid"></div>
+
+        <div class="alto-conceito">
+            <div class="texto-sagrado">
+                <h2>🌪️ POMBAGIRA <span style="color:#ff8c00;">&</span> <span class="destaque-trans">PESSOAS TRANS</span></h2>
+                <p style="font-size:1rem; margin: 0.8rem 0;">A rua, a encruzilhada, o mistério. Mulheres trans, travestis, homens trans e não-binaries que incorporam o arquétipo da Pombagira: liberdade, desejo, revolução e poder. Este espaço é fogo, é viço, é resistência.</p>
+                <p><i class="fas fa-star" style="color:#daa520;"></i> "A Pombagira não pede licença, ela abre seus próprios caminhos."</p>
+            </div>
+            <div class="selo-pombagira">
+                <span style="transform: rotate(-5deg); display: inline-block;">💄🌹🥀</span>
+            </div>
+        </div>
+
+        <div class="trindade-github">
+            <div class="git-org"><i class="fab fa-github"></i> <a href="https://github.com/pombagiras" target="_blank">pombagiras</a></div>
+            <div class="git-org"><i class="fab fa-github"></i> <a href="https://github.com/Orgulho-Trans" target="_blank">Orgulho-Trans</a></div>
+            <div class="git-org"><i class="fab fa-github"></i> <a href="https://github.com/alexialuzdeferro" target="_blank">alexialuzdeferro</a></div>
+        </div>
+
+        <div class="paginas-oficiais">
+            <div class="oficial-card"><a href="https://bio.site/AlmasdePombagira" target="_blank"><i class="fas fa-star-of-life"></i> Bio.site</a></div>
+            <div class="oficial-card"><a href="https://linktr.ee/alexiarosadefogo" target="_blank"><i class="fas fa-link"></i> Linktree</a></div>
+            <div class="oficial-card"><a href="https://pombagiras.my.canva.site/" target="_blank"><i class="fas fa-paint-brush"></i> Canva Site</a></div>
+        </div>
+
+        <div class="feature-spotify">
+            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+                <i class="fab fa-spotify" style="font-size:2.5rem; color:#1DB954;"></i>
+                <span style="font-weight:800; font-size:0.9rem;">PODCAST: POMBAGIRAS: VOZES DA ENCRUZILHADA</span>
+            </div>
+            <div class="spotify-player-placeholder">
+                <div class="fake-player">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Ouça agora</span>
+                </div>
+                <a href="https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ" target="_blank" class="btn-ouvir">ABRIR</a>
+            </div>
+        </div>
+
+        <div class="axe-footer">
+            <span class="rosa-giratoria">🌹</span> todas as redes em um só corpo: <strong>@alexiamelusine · @almasdepombagira</strong> <span class="rosa-giratoria">🌹</span><br>
+            <span style="letter-spacing: 4px;">🔥 🥀 🔥</span><br>
+            <div class="small-note">axé para todas que lutam, existem e amam · 28 conexões sagradas</div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const redes = [
+                { nome: "TikTok · Alexia Melusine", icon: "fab fa-tiktok", url: "https://www.tiktok.com/@alexia.melusine", handle: "@alexia.melusine" },
+                { nome: "TikTok · Espelhos", icon: "fab fa-tiktok", url: "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR", handle: "@espelhosdepombagira" },
+                { nome: "TikTok · Almas", icon: "fab fa-tiktok", url: "https://www.tiktok.com/@almasdepombagira?lang=pt-BR", handle: "@almasdepombagira" },
+                { nome: "TikTok · Alexia Rosa", icon: "fab fa-tiktok", url: "https://www.tiktok.com/@alexiarosadefogo?lang=pt-BR", handle: "@alexiarosadefogo" },
+                { nome: "YouTube · Almas", icon: "fab fa-youtube", url: "https://www.youtube.com/@almasdepombagira", handle: "@almasdepombagira" },
+                { nome: "Instagram · Almas", icon: "fab fa-instagram", url: "https://www.instagram.com/almasdepombagira/", handle: "@almasdepombagira" },
+                { nome: "Instagram · Alexia", icon: "fab fa-instagram", url: "https://www.instagram.com/alexiamelusine/", handle: "@alexiamelusine" },
+                
+                // THREADS - usando ícone alternativo que funciona
+                { nome: "Threads · Almas", icon: "fas fa-at", url: "https://www.threads.net/@almasdepombagira", handle: "@almasdepombagira" },
+                { nome: "Threads · Alexia", icon: "fas fa-at", url: "https://www.threads.net/@alexiamelusine", handle: "@alexiamelusine" },
+                
+                { nome: "Facebook · Alexia", icon: "fab fa-facebook", url: "https://www.facebook.com/alexia.tsan.7", handle: "alexia.tsan.7" },
+                
+                // BLUESKY - usando ícone de nuvem/pássaro
+                { nome: "Bluesky · Almas", icon: "fas fa-cloud-sun", url: "https://bsky.app/profile/almasdepombagira.bsky.social", handle: "@almasdepombagira" },
+                
+                { nome: "Meta AI · Alexia", icon: "fas fa-robot", url: "https://www.meta.ai/@alexiamelusine", handle: "@alexiamelusine" },
+                { nome: "Sora ChatGPT", icon: "fas fa-comment-dots", url: "https://sora.chatgpt.com/profile/alexialuzdeferro", handle: "alexialuzdeferro" },
+                { nome: "Telegram · Pomba Giras", icon: "fab fa-telegram", url: "https://t.me/pomba_giras", handle: "pomba_giras" },
+                { nome: "WhatsApp Channel", icon: "fab fa-whatsapp", url: "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G", handle: "Canal Pombagira" },
+                { nome: "Discord", icon: "fab fa-discord", url: "https://discord.gg/gWZP8R7Dqu", handle: "gWZP8R7Dqu" },
+                { nome: "Pinterest · Almas", icon: "fab fa-pinterest", url: "https://br.pinterest.com/almasdepombagira/", handle: "@almasdepombagira" },
+                { nome: "Kwai · Almas", icon: "fas fa-video", url: "https://www.kwai.com/@AlmasdePombagira", handle: "@AlmasdePombagira" },
+                { nome: "Kwai · Alexia Rosa", icon: "fas fa-video", url: "https://www.kwai.com/@AlexiaRosadeFogo", handle: "@AlexiaRosadeFogo" },
+                { nome: "Kwai · Espelhos", icon: "fas fa-video", url: "https://www.kwai.com/@espelhosdepombagira", handle: "@espelhosdepombagira" },
+                { nome: "Reddit · Alexia", icon: "fab fa-reddit-alien", url: "https://www.reddit.com/user/Alexia-Luz-de-Ferro/", handle: "Alexia-Luz-de-Ferro" },
+                { nome: "X · PambuNjila", icon: "fab fa-x-twitter", url: "https://x.com/PambuNjila", handle: "@PambuNjila" },
+                { nome: "Substack · Alexia", icon: "fas fa-envelope-open-text", url: "https://substack.com/@alexiamelusine", handle: "@alexiamelusine" },
+                { nome: "Medium · Alexia", icon: "fab fa-medium", url: "https://medium.com/@alexiamelusine", handle: "@alexiamelusine" },
+                { nome: "Mastodon · Alexia", icon: "fab fa-mastodon", url: "https://mastodon.social/@alexiamelusine", handle: "@alexiamelusine" },
+                { nome: "Snapchat · Alexia", icon: "fab fa-snapchat", url: "https://www.snapchat.com/@alexiamelusine?sender_web_id=75dc33ce-4b6a-44c8-aa33-4eb37c792400", handle: "@alexiamelusine" },
+                { nome: "Tumblr · Alexia", icon: "fab fa-tumblr", url: "https://www.tumblr.com/alexiamelusine", handle: "alexiamelusine" },
+                { nome: "Spotify · Podcast", icon: "fab fa-spotify", url: "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ", handle: "Pombagiras Podcast" }
+            ];
+
+            const grid = document.getElementById('redesGrid');
+            if (grid) {
+                grid.innerHTML = '';
+                
+                redes.forEach(r => {
+                    const card = document.createElement('a');
+                    card.href = r.url;
+                    card.target = '_blank';
+                    card.rel = 'noopener noreferrer';
+                    card.className = 'link-card';
+                    
+                    card.innerHTML = `
+                        <i class="${r.icon}"></i>
+                        <span class="link-nome">${r.nome}</span>
+                        <span class="link-handle" title="${r.handle}">${r.handle}</span>
+                    `;
+                    grid.appendChild(card);
+                });
+            }
+
+            const contadorNumero = document.querySelector('.contador-numero');
+            if (contadorNumero) {
+                contadorNumero.textContent = redes.length;
+            }
+        })();
+    </script>
+</body>
+</html>
